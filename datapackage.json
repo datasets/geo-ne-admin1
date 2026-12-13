@@ -1,8 +1,8 @@
 {
   "name": "geo-ne-admin1",
-  "title": "Natural Earth Admin1 Polygons as GeoJSON",
+  "title": "World state and province boundaries",
+  "description": "Boundaries of about 4,600 states, provinces and similar regions in 253 countries and territories; the United Kingdom is split into 232, more than any other country. From Natural Earth, as GeoJSON with names, ISO codes and translations.",
   "version": "0.1.0",
-  "description": "GeoJSON polygons for the first-order administrative subdivisions of the world (states, provinces, regions and similar), from Natural Earth.",
   "repository": {
     "type": "git",
     "url": "git://github.com/datasets/geo-ne-admin1.git"
@@ -32,30 +32,30 @@
       "path": "data/admin1.geojson",
       "format": "geojson",
       "mediatype": "application/json",
-        "schema": {
-          "fields": [
-            {
-              "name": "name",
-              "description": "Common name of the administrative subdivision",
-              "type": "string"
-            },
-            {
-              "name": "admin",
-              "description": "Country name",
-              "type": "string"
-            },
-            {
-              "name": "iso_3166_2",
-              "description": "ISO 3166-2 subdivision code",
-              "type": "string"
-            },
-            {
-              "name": "adm0_a3",
-              "description": "ISO 3166-1 alpha-3 country code",
-              "type": "string"
-            }
-          ]
-        }
+      "schema": {
+        "fields": [
+          {
+            "name": "name",
+            "description": "Common name of the administrative subdivision",
+            "type": "string"
+          },
+          {
+            "name": "admin",
+            "description": "Country name",
+            "type": "string"
+          },
+          {
+            "name": "iso_3166_2",
+            "description": "ISO 3166-2 subdivision code",
+            "type": "string"
+          },
+          {
+            "name": "adm0_a3",
+            "description": "ISO 3166-1 alpha-3 country code",
+            "type": "string"
+          }
+        ]
+      }
     }
   ],
   "homepage": "https://github.com/datasets/geo-ne-admin1",
