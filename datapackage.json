@@ -62,5 +62,182 @@
   "collection": "geojson",
   "has_solutions": [
     "global-country-region-reference-data"
+  ],
+  "views": [
+    {
+      "name": "top",
+      "title": "The United Kingdom is cut into 232 pieces on this map; Russia into 86",
+      "description": "Number of first-level regions Natural Earth draws, for the 12 countries with the most. The UK is shown by county, borough and council area, not as England, Scotland, Wales and Northern Ireland.",
+      "resources": [
+        "admin1"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": 330,
+        "layer": [
+          {
+            "data": {
+              "values": [
+                {
+                  "country": "United Kingdom",
+                  "regions": 232
+                },
+                {
+                  "country": "Slovenia",
+                  "regions": 193
+                },
+                {
+                  "country": "Latvia",
+                  "regions": 119
+                },
+                {
+                  "country": "Philippines",
+                  "regions": 118
+                },
+                {
+                  "country": "Uganda",
+                  "regions": 112
+                },
+                {
+                  "country": "Italy",
+                  "regions": 110
+                },
+                {
+                  "country": "France",
+                  "regions": 101
+                },
+                {
+                  "country": "Russia",
+                  "regions": 86
+                },
+                {
+                  "country": "North Macedonia",
+                  "regions": 84
+                },
+                {
+                  "country": "Türkiye",
+                  "regions": 81
+                },
+                {
+                  "country": "Azerbaijan",
+                  "regions": 78
+                },
+                {
+                  "country": "Thailand",
+                  "regions": 77
+                }
+              ]
+            },
+            "mark": {
+              "type": "bar",
+              "color": "#111827"
+            },
+            "encoding": {
+              "y": {
+                "field": "country",
+                "type": "nominal",
+                "sort": null,
+                "title": null,
+                "axis": {
+                  "labelLimit": 260
+                }
+              },
+              "x": {
+                "field": "regions",
+                "type": "quantitative",
+                "title": "Regions on the map",
+                "axis": {
+                  "format": ",.0f"
+                }
+              }
+            }
+          },
+          {
+            "data": {
+              "values": [
+                {
+                  "country": "United Kingdom",
+                  "regions": 232
+                },
+                {
+                  "country": "Slovenia",
+                  "regions": 193
+                },
+                {
+                  "country": "Latvia",
+                  "regions": 119
+                },
+                {
+                  "country": "Philippines",
+                  "regions": 118
+                },
+                {
+                  "country": "Uganda",
+                  "regions": 112
+                },
+                {
+                  "country": "Italy",
+                  "regions": 110
+                },
+                {
+                  "country": "France",
+                  "regions": 101
+                },
+                {
+                  "country": "Russia",
+                  "regions": 86
+                },
+                {
+                  "country": "North Macedonia",
+                  "regions": 84
+                },
+                {
+                  "country": "Türkiye",
+                  "regions": 81
+                },
+                {
+                  "country": "Azerbaijan",
+                  "regions": 78
+                },
+                {
+                  "country": "Thailand",
+                  "regions": 77
+                }
+              ]
+            },
+            "mark": {
+              "type": "text",
+              "align": "left",
+              "dx": 4
+            },
+            "encoding": {
+              "y": {
+                "field": "country",
+                "type": "nominal",
+                "sort": null,
+                "title": null,
+                "axis": {
+                  "labelLimit": 260
+                }
+              },
+              "x": {
+                "field": "regions",
+                "type": "quantitative",
+                "title": "Regions on the map",
+                "axis": {
+                  "format": ",.0f"
+                }
+              },
+              "text": {
+                "field": "regions",
+                "type": "quantitative",
+                "format": ",.0f"
+              }
+            }
+          }
+        ]
+      }
+    }
   ]
 }
