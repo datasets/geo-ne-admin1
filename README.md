@@ -2,7 +2,7 @@
 
 # Natural Earth Admin-1 States and Provinces as GeoJSON
 
-GeoJSON polygons for the world's states, provinces, counties and similar areas, one set for each country, from Natural Earth.
+One Russian region, Sakha, is bigger than Argentina. GeoJSON polygons for the world's states, provinces, counties and similar areas, one set for each country, from Natural Earth.
 
 Column definitions and types are in `datapackage.json`.
 

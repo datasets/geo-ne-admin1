@@ -1,7 +1,7 @@
 {
   "name": "geo-ne-admin1",
   "title": "World state and province boundaries",
-  "description": "Boundaries of about 4,600 states, provinces and similar regions in 253 countries and territories; the United Kingdom is split into 232, more than any other country. From Natural Earth, as GeoJSON with names, ISO codes and translations.",
+  "description": "One Russian region, Sakha, is bigger than Argentina. Boundaries of about 4,600 states, provinces and similar regions in 253 countries and territories, from Natural Earth, as GeoJSON with names, ISO codes and translations.",
   "version": "0.1.0",
   "repository": {
     "type": "git",
