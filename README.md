@@ -2,7 +2,7 @@
 
 # Natural Earth Admin-1 States and Provinces as GeoJSON
 
-GeoJSON polygons for the first-order administrative subdivisions of the world (states, provinces, regions and similar), taken from Natural Earth.
+GeoJSON polygons for the areas Natural Earth calls admin-1: states, provinces, counties and similar, one set for each country.
 
 Column definitions and types are in `datapackage.json`.
 
@@ -28,7 +28,7 @@ Column definitions and types are in `datapackage.json`.
 
 The other properties are Natural Earth map-drawing hints (for example `scalerank`, `labelrank`, `min_label`, `max_label`, `mapcolor9`). `datapackage.json` lists only the four main fields (`name`, `admin`, `iso_3166_2`, `adm0_a3`). Every property is in the file.
 
-[Admin-1][doc] is the first level below the country. It is very different from country to country: in the United States of America it is the states, whereas in the United Kingdom it does not represent the inner countries (England, Scotland and so on). For more information, see the [Natural Earth documentation][doc] or the [table of administrative divisions by country][wiki-divisions].
+[Admin-1][doc] is meant to be the first level below the country, but in this file the level differs from country to country. The United States has its states. The United Kingdom has counties, boroughs and council areas, not England, Scotland, Wales and Northern Ireland. France has its departments and Italy its provinces, not the larger regions they belong to. For more information, see the [Natural Earth documentation][doc] or the [table of administrative divisions by country][wiki-divisions].
 
 ### Known limitations
 
@@ -36,6 +36,7 @@ The other properties are Natural Earth map-drawing hints (for example `scalerank
 * `iso_3166_2` is always filled, but some values are Natural Earth placeholders rather than real ISO codes. They are used for disputed or special areas, for example `SY-X01~` or `-99-X16~`. Real ISO codes look like `AR-E`.
 * `iso_3166_2` is not unique. Some codes appear on more than one feature, for example a city and the province around it, or several districts that carry the code of their region. Join on it with care.
 * `adm0_a3` is not always an ISO code (see the table), and `iso_a2` is `-1` for some disputed and special areas.
+* Crimea and Sevastopol are listed under Russia (`admin` is `Russia`, `iso_a2` is `RU`), though their `iso_3166_2` codes are Ukraine's, `UA-43` and `UA-40`.
 * Some properties are empty on many features (for example `name_local`, `region`, `note`).
 * The data is the development version of Natural Earth, not a numbered release (see Preparation). The theme is also marked as beta on the Natural Earth download page.
 * The licence of a few columns is unclear (see License).

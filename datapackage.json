@@ -51,7 +51,7 @@
           },
           {
             "name": "adm0_a3",
-            "description": "ISO 3166-1 alpha-3 country code",
+            "description": "Natural Earth country code. Follows ISO 3166-1 alpha-3, except for disputed and special areas, for example CYN for Northern Cyprus",
             "type": "string"
           }
         ]
@@ -67,7 +67,7 @@
     {
       "name": "top",
       "title": "The United Kingdom is cut into 232 pieces on this map; Russia into 86",
-      "description": "Number of first-level regions Natural Earth draws, for the 12 countries with the most. The UK is shown by county, borough and council area, not as England, Scotland, Wales and Northern Ireland.",
+      "description": "Number of areas Natural Earth draws, for the 12 countries with the most. The level differs: the UK is shown by county, borough and council area, France by department, Italy by province. Russia's 86 include Crimea and Sevastopol.",
       "resources": [
         "admin1"
       ],
